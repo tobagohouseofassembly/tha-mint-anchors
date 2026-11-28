@@ -1,0 +1,19 @@
+{
+  "headSeq": null,
+  "headHash": null,
+  "entries": 16418,
+  "chainOk": false,
+  "anchoredAt": "2026-11-28T18:20:40.924Z",
+  "signatureHead": {
+    "headSeq": 16476,
+    "headHash": "6c02bd26ae156f76abb4b470f0ac11bea07bf6c1740133fd4766693bb62101b7",
+    "entries": 15143,
+    "chainOk": true
+  },
+  "keyManifest": {
+    "hash": "0afe47eeeaa129eec19be64dbd7747f098ee730c45ec06a22612131782f9d14e",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "6c02bd26ae156f76abb4b470f0ac11bea07bf6c1740133fd4766693bb62101b7|0afe47eeeaa129eec19be64dbd7747f098ee730c45ec06a22612131782f9d14e"
+}
