@@ -1,9 +1,9 @@
 {
   "headSeq": null,
   "headHash": null,
-  "entries": 16395,
+  "entries": 16397,
   "chainOk": false,
-  "anchoredAt": "2026-11-28T16:20:42.701Z",
+  "anchoredAt": "2026-11-28T17:20:40.275Z",
   "signatureHead": {
     "headSeq": 16354,
     "headHash": "f56f0c1c4842c5b734286d5bc7a0e50fa65fcc49aea00a9fb8639802414e6d47",
