@@ -1,13 +1,13 @@
 {
-  "headSeq": 16466,
-  "headHash": "73c2a605bbaea9040742afeee3febb3407090a52e2445729e9d5bddea9d8fc2c",
-  "entries": 0,
+  "headSeq": 16476,
+  "headHash": "ce1dcacd299c0d8a071484bd5acf952869864d982f335c4a5a47d87ffdd855d9",
+  "entries": 16469,
   "chainOk": true,
-  "anchoredAt": "2026-11-29T14:10:21.468Z",
+  "anchoredAt": "2026-11-29T14:20:21.251Z",
   "signatureHead": {
-    "headSeq": 16476,
-    "headHash": "6c02bd26ae156f76abb4b470f0ac11bea07bf6c1740133fd4766693bb62101b7",
-    "entries": 0,
+    "headSeq": 16512,
+    "headHash": "61c46ebd0b6eeab109946b90861c0d6d74075c95ec365c7b5134fe8deaa6b5b5",
+    "entries": 15179,
     "chainOk": true
   },
   "tip": {
@@ -20,5 +20,11 @@
       "hash": "61c46ebd0b6eeab109946b90861c0d6d74075c95ec365c7b5134fe8deaa6b5b5"
     }
   },
-  "kind": "light"
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "ce1dcacd299c0d8a071484bd5acf952869864d982f335c4a5a47d87ffdd855d9|61c46ebd0b6eeab109946b90861c0d6d74075c95ec365c7b5134fe8deaa6b5b5|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full"
 }
