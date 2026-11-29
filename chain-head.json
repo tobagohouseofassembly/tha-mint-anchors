@@ -2,7 +2,7 @@
   "headSeq": 16502,
   "headHash": "04c7633b8a56fc08c2df1a95b61f99f43d35e0a066586e09abdde040334b40ab",
   "entries": 0,
-  "anchoredAt": "2026-11-29T21:00:21.651Z",
+  "anchoredAt": "2026-11-29T21:10:21.229Z",
   "signatureHead": {
     "headSeq": 16512,
     "headHash": "61c46ebd0b6eeab109946b90861c0d6d74075c95ec365c7b5134fe8deaa6b5b5",
@@ -20,7 +20,7 @@
   },
   "kind": "light",
   "code": {
-    "commit": "bd6cc227f9a9b4db2de4ce8af5e375069b022bc9",
-    "deployment": "dpl_8722WTStMYzy7NjD14B6G7n4SsGs"
+    "commit": "06349a55ae87b956aaa0a21f0579cd701cf41a57",
+    "deployment": "dpl_3HKNyxagCanFzAfPnBeizap8WKWg"
   }
 }
