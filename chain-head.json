@@ -4,7 +4,7 @@
   "entries": 0,
   "chainOk": true,
   "chainCheckedAt": "2026-11-30T13:20:21.250Z",
-  "anchoredAt": "2026-11-30T14:00:21.324Z",
+  "anchoredAt": "2026-11-30T14:10:21.616Z",
   "signatureHead": {
     "headSeq": 16840,
     "headHash": "ace054bf9780832ba13b64d0cb8ab1bf6f23ee31abe3e6276818b5be97eec2c3",
@@ -17,13 +17,13 @@
       "hash": "d357562f4b78718d653292fd68048b9650210c76e3c7282b2219a7eb42257ee3"
     },
     "signatures": {
-      "seq": 16857,
-      "hash": "a0ec78c74affa0c14d3b662b6b80b7e72c4bf02c45a522aadafa36309de36eaa"
+      "seq": 16859,
+      "hash": "f34a1fa3877e6c1ba77371b0241cd02e1e5f2562cfed70f007ecce416c019a3c"
     }
   },
   "kind": "light",
   "code": {
-    "commit": "e857e3a3be9b030bd6867441cef02bdbad39d533",
-    "deployment": "dpl_5izz8pe5PkeF6nu1HYEmfJoaGRYX"
+    "commit": "0fe8dc455313a2055480e05b9c514c273c810880",
+    "deployment": "dpl_H2jXkDan95qPHQrhKoLKmE2oNjx5"
   }
 }
