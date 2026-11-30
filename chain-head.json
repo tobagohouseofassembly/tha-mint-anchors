@@ -1,29 +1,45 @@
 {
-  "headSeq": 16774,
-  "headHash": "4e7b90cc1149744f1305b244828603c2106704217ec39402b6ee9e688ad60126",
-  "entries": 0,
+  "headSeq": 16819,
+  "headHash": "69530aea3b884728ccb62c97650475648cb34de482977de0e473573c9be2ccbb",
+  "entries": 16812,
   "chainOk": true,
-  "chainCheckedAt": "2026-11-30T17:20:21.298Z",
-  "anchoredAt": "2026-11-30T18:10:21.586Z",
+  "chainCheckedAt": "2026-11-30T18:20:21.373Z",
+  "anchoredAt": "2026-11-30T18:20:21.373Z",
   "signatureHead": {
-    "headSeq": 17000,
-    "headHash": "f148dbdc5a161c990d1133ac7f6e6d3b1548012ff76fcd7154c0e2ffee8f9351",
-    "entries": 0,
+    "headSeq": 17089,
+    "headHash": "ed3d372047b58e9314bb5b3dbff3f83cf109db61a9bb4b847e7455ac6dfb8872",
+    "entries": 15752,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 16808,
-      "hash": "6f0071e35ddb9464435ad72a7fe5ba17d2ed1308cf03d1793eb91658c44da7c0"
+      "seq": 16819,
+      "hash": "69530aea3b884728ccb62c97650475648cb34de482977de0e473573c9be2ccbb"
     },
     "signatures": {
-      "seq": 17068,
-      "hash": "873d43f939db016cb9f8766be85a7c4536a1f484cb2f2cfd6172485d91be429d"
+      "seq": 17089,
+      "hash": "ed3d372047b58e9314bb5b3dbff3f83cf109db61a9bb4b847e7455ac6dfb8872"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "69530aea3b884728ccb62c97650475648cb34de482977de0e473573c9be2ccbb|ed3d372047b58e9314bb5b3dbff3f83cf109db61a9bb4b847e7455ac6dfb8872|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "1ea9a1c66558f8ba03048d875f70bc4def42a536",
-    "deployment": "dpl_PBw8VZNopLgqTwFK3enT9kh5vahk"
+    "commit": "e7118e95eb5391f3afbdf3b90e73f9d84b9ea282",
+    "deployment": "dpl_8Uok7Rxa88fiAyS81zVsm29qzFS2"
   }
 }
