@@ -1,29 +1,45 @@
 {
-  "headSeq": 17047,
-  "headHash": "5611c5a32100d56382413a33790e8c23c947442a43a01e5c8bbb514f3d5ab1cf",
-  "entries": 0,
+  "headSeq": 17074,
+  "headHash": "b8c2f64b411a253ce09200fb2746432a2968f8c0a309860f966aca7295290d02",
+  "entries": 17067,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-01T13:20:21.414Z",
-  "anchoredAt": "2026-12-01T14:10:21.360Z",
+  "chainCheckedAt": "2026-12-01T14:20:21.382Z",
+  "anchoredAt": "2026-12-01T14:20:21.382Z",
   "signatureHead": {
-    "headSeq": 17297,
-    "headHash": "694d230a2449f85be96ae4078ce32ffc8da7687ea03eaa9f07b9b52ccccd0e61",
-    "entries": 0,
+    "headSeq": 17330,
+    "headHash": "29282d524ff8c9209e3ea1f944e397d7318d487a63c398ef779d9408127e0975",
+    "entries": 15991,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 17065,
-      "hash": "5df5be5382736d26051fb2587c560e31349740169b3a83006b63293e2755d3a9"
+      "seq": 17074,
+      "hash": "b8c2f64b411a253ce09200fb2746432a2968f8c0a309860f966aca7295290d02"
     },
     "signatures": {
-      "seq": 17327,
-      "hash": "8de5737b362e37190c151ec81adaf24f2deb7a315e17936521a52b783a1a83d2"
+      "seq": 17330,
+      "hash": "29282d524ff8c9209e3ea1f944e397d7318d487a63c398ef779d9408127e0975"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "b8c2f64b411a253ce09200fb2746432a2968f8c0a309860f966aca7295290d02|29282d524ff8c9209e3ea1f944e397d7318d487a63c398ef779d9408127e0975|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "0e82fae40868121502f43150f9da921fdc0f9b18",
-    "deployment": "dpl_xaBWimbgCq94fHfQkXKD6meYiUzq"
+    "commit": "c1d3bfee3854fdb74decc1cd2513ce88f7a8e0b7",
+    "deployment": "dpl_6HdagmvpMAp2RmwVkYJmhmFX38mg"
   }
 }
