@@ -1,29 +1,45 @@
 {
-  "headSeq": 17431,
-  "headHash": "28e55f5497e39491922415e8c28fca4738edd2cce50d55da74665e82db1f021a",
-  "entries": 0,
+  "headSeq": 17450,
+  "headHash": "ef9a8ab8844b232d2c9a4339aa5298e769209e139e77f231764a29df62a2e24d",
+  "entries": 17443,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-02T17:20:21.375Z",
-  "anchoredAt": "2026-12-02T18:10:21.327Z",
+  "chainCheckedAt": "2026-12-02T18:20:21.531Z",
+  "anchoredAt": "2026-12-02T18:20:21.531Z",
   "signatureHead": {
-    "headSeq": 17840,
-    "headHash": "bd626e7eddca1d0116b7b118bf853ac3d48f43eb75a1d31853c726c7b0066c1f",
-    "entries": 0,
+    "headSeq": 17875,
+    "headHash": "04a8398c10479a882f7d4bebfda93da17c2248a3a7fdafb0b9e10b22db26604e",
+    "entries": 16531,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 17448,
-      "hash": "66aa50ff203a1929dbf3a38f514f3d2074265e483a068df4f72ae2acc8c03d54"
+      "seq": 17450,
+      "hash": "ef9a8ab8844b232d2c9a4339aa5298e769209e139e77f231764a29df62a2e24d"
     },
     "signatures": {
-      "seq": 17870,
-      "hash": "d064940739161a7aeea9bf5d7875076857e02bf1868149400f6fad4c720d60ec"
+      "seq": 17875,
+      "hash": "04a8398c10479a882f7d4bebfda93da17c2248a3a7fdafb0b9e10b22db26604e"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "ef9a8ab8844b232d2c9a4339aa5298e769209e139e77f231764a29df62a2e24d|04a8398c10479a882f7d4bebfda93da17c2248a3a7fdafb0b9e10b22db26604e|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "c603b4c6d138dc7ef9aaf64a6d129870d786cf91",
-    "deployment": "dpl_Djy66qXvcSrJyk9wAKM68Gp2Lu4g"
+    "commit": "8db04bd05149fb05c621ce3992d5cfffc4fae778",
+    "deployment": "dpl_7X88vCsNKWvLhLDDvavwgftUsNwc"
   }
 }
