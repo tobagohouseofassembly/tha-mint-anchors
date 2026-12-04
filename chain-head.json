@@ -1,29 +1,45 @@
 {
-  "headSeq": 18652,
-  "headHash": "5f9dfa8d14d4ecb50c3b65884f77e67b72a5d81ed8c1e14b08048b7be8357e39",
-  "entries": 0,
+  "headSeq": 18692,
+  "headHash": "9d3d97e64016cb4ed20e1a1897975af50cf1641cfd7a88d4776240cf8c43e76e",
+  "entries": 18685,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-04T15:20:21.416Z",
-  "anchoredAt": "2026-12-04T16:10:21.529Z",
+  "chainCheckedAt": "2026-12-04T16:20:21.441Z",
+  "anchoredAt": "2026-12-04T16:20:21.441Z",
   "signatureHead": {
-    "headSeq": 19877,
-    "headHash": "bae50010434542998d053ac6214b510c3f89039380c34d04e063c81dd2fab0c6",
-    "entries": 0,
+    "headSeq": 19917,
+    "headHash": "a8743e264768ad48048aa611e4caea1a3111093e6692f24089346e1ab448e4cd",
+    "entries": 18544,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 18690,
-      "hash": "bcb7e1fda3f5690b2625fd323dd206e3a6eb61e59ef5d5945bc996348fe17f1f"
+      "seq": 18692,
+      "hash": "9d3d97e64016cb4ed20e1a1897975af50cf1641cfd7a88d4776240cf8c43e76e"
     },
     "signatures": {
-      "seq": 19912,
-      "hash": "3a6807ce1efbc11cf90a7f1bfbf8a31783337f5c0d38bd1ccb8b4248bee34748"
+      "seq": 19917,
+      "hash": "a8743e264768ad48048aa611e4caea1a3111093e6692f24089346e1ab448e4cd"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "9d3d97e64016cb4ed20e1a1897975af50cf1641cfd7a88d4776240cf8c43e76e|a8743e264768ad48048aa611e4caea1a3111093e6692f24089346e1ab448e4cd|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "fab8f0ecd5a20025baef453be89b500cbc4b5921",
-    "deployment": "dpl_662oVMCcRRNF5FGBGNhBGsC36eS5"
+    "commit": "c4ba7ada4db824c40c1ceb11f51125c2bd26f898",
+    "deployment": "dpl_CADgLAv31G4TnYdP2NmJBoWT1YjN"
   }
 }
