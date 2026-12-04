@@ -1,29 +1,45 @@
 {
-  "headSeq": 18531,
-  "headHash": "74af04c208198695fd4cf5577219124ff5efc6e0fe6448a83b25490740723549",
-  "entries": 0,
+  "headSeq": 18652,
+  "headHash": "5f9dfa8d14d4ecb50c3b65884f77e67b72a5d81ed8c1e14b08048b7be8357e39",
+  "entries": 18645,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-04T14:20:21.501Z",
-  "anchoredAt": "2026-12-04T15:10:21.349Z",
+  "chainCheckedAt": "2026-12-04T15:20:21.416Z",
+  "anchoredAt": "2026-12-04T15:20:21.416Z",
   "signatureHead": {
-    "headSeq": 19589,
-    "headHash": "a1b7fff34f5222468231bfd60bdbbbba60beee38ede5f4b3eaa932c61ad8582d",
-    "entries": 0,
+    "headSeq": 19877,
+    "headHash": "bae50010434542998d053ac6214b510c3f89039380c34d04e063c81dd2fab0c6",
+    "entries": 18507,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 18641,
-      "hash": "28a93ecaf1590345981e8fd3c51ad1c565c5c7b64b0098f92130643c8d32005c"
+      "seq": 18652,
+      "hash": "5f9dfa8d14d4ecb50c3b65884f77e67b72a5d81ed8c1e14b08048b7be8357e39"
     },
     "signatures": {
-      "seq": 19837,
-      "hash": "d1e9c441db3a8150f1c8f94cc45b9f879b1188c005c033ebc4279ea427b6bb81"
+      "seq": 19877,
+      "hash": "bae50010434542998d053ac6214b510c3f89039380c34d04e063c81dd2fab0c6"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "5f9dfa8d14d4ecb50c3b65884f77e67b72a5d81ed8c1e14b08048b7be8357e39|bae50010434542998d053ac6214b510c3f89039380c34d04e063c81dd2fab0c6|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "b430d5315c720a2c0f0ff0cf6687ba3d90ebff1b",
-    "deployment": "dpl_47xhQuUYqyET9ZV1yexJgrsFRXW4"
+    "commit": "fab8f0ecd5a20025baef453be89b500cbc4b5921",
+    "deployment": "dpl_662oVMCcRRNF5FGBGNhBGsC36eS5"
   }
 }
