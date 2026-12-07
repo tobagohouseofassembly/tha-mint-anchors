@@ -1,29 +1,45 @@
 {
-  "headSeq": 19196,
-  "headHash": "388ebb007ef15b1593d71b59aecea3538034efae751ad9ff513eca3859181ef0",
-  "entries": 0,
+  "headSeq": 19233,
+  "headHash": "dfca04f44676b2a4931695ba849c0c8697fca3339c2065289740a98e44fe5d62",
+  "entries": 19226,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-07T15:20:21.530Z",
-  "anchoredAt": "2026-12-07T16:10:21.223Z",
+  "chainCheckedAt": "2026-12-07T16:20:21.516Z",
+  "anchoredAt": "2026-12-07T16:20:21.516Z",
   "signatureHead": {
-    "headSeq": 21138,
-    "headHash": "8a2b89ee849ad8e8bd827cc60f018ad78b20117bba96e35d0fba76752b5b6e39",
-    "entries": 0,
+    "headSeq": 21175,
+    "headHash": "8f79e3ed1a631afa55fe4a5187768e4bd2f0e80b5b39822d6f6bdf8a3e055629",
+    "entries": 19795,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 19222,
-      "hash": "0eef885bc9ad5b06416b7956728a4b8694cea0ed26bd6a9f681152fc00eaeeba"
+      "seq": 19233,
+      "hash": "dfca04f44676b2a4931695ba849c0c8697fca3339c2065289740a98e44fe5d62"
     },
     "signatures": {
-      "seq": 21163,
-      "hash": "fec1b47818f71eb1b0704070691c34b5b2af0bc8bccb6b56061181b79ef9f10d"
+      "seq": 21175,
+      "hash": "8f79e3ed1a631afa55fe4a5187768e4bd2f0e80b5b39822d6f6bdf8a3e055629"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "dfca04f44676b2a4931695ba849c0c8697fca3339c2065289740a98e44fe5d62|8f79e3ed1a631afa55fe4a5187768e4bd2f0e80b5b39822d6f6bdf8a3e055629|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "3120e2e61eab3bdd6aa7193209d6860218f1cf16",
-    "deployment": "dpl_2TWEs4ex8uU6ZafeDtBcJyu7SrZb"
+    "commit": "a310bd887ee705d8b98f7a4209fad64e62642d98",
+    "deployment": "dpl_J1BQTAF8DbQ5VpFxQwaWokC134FF"
   }
 }
