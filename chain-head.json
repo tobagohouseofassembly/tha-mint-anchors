@@ -1,29 +1,45 @@
 {
-  "headSeq": 19740,
-  "headHash": "e55557561e8356c8c6d1d074d44f669e97b13bd03c5ad6dbe9276a0063adcf21",
-  "entries": 0,
+  "headSeq": 19762,
+  "headHash": "9806e867b5e2e3f6946be7d0c83af874e994d568ab12f7a7173ce0579f0cd2da",
+  "entries": 19755,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-08T18:20:21.746Z",
-  "anchoredAt": "2026-12-08T19:10:21.256Z",
+  "chainCheckedAt": "2026-12-08T19:20:21.274Z",
+  "anchoredAt": "2026-12-08T19:20:21.274Z",
   "signatureHead": {
-    "headSeq": 22103,
-    "headHash": "4285f58be2843f282f5412a58941aa139133322aba3373a7272694738facb01e",
-    "entries": 0,
+    "headSeq": 22158,
+    "headHash": "985d0f23ee3d3d714e94e54fb17a690ed402cd2af5304d0207625de2ca6765a5",
+    "entries": 20778,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 19758,
-      "hash": "8f7968a2b57df17347bf8459258d175e92db3d31cb5e021935b0a12ad0902e81"
+      "seq": 19762,
+      "hash": "9806e867b5e2e3f6946be7d0c83af874e994d568ab12f7a7173ce0579f0cd2da"
     },
     "signatures": {
-      "seq": 22154,
-      "hash": "dcb19ef82a261da677d8e3d548dd0e769deda3d8f05422d041f2c40a38b08d10"
+      "seq": 22158,
+      "hash": "985d0f23ee3d3d714e94e54fb17a690ed402cd2af5304d0207625de2ca6765a5"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "9806e867b5e2e3f6946be7d0c83af874e994d568ab12f7a7173ce0579f0cd2da|985d0f23ee3d3d714e94e54fb17a690ed402cd2af5304d0207625de2ca6765a5|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "27de4310535f50f6fd81ffdd71d74c2234cb5a71",
-    "deployment": "dpl_HFcG86mrNHCgGDbBcPs3rd1Wwvwb"
+    "commit": "779e3bd756860ea2da1c33583dbc589e6ebe6128",
+    "deployment": "dpl_EQy6o3UA78Sz6EQVsUxGn2BdDmDp"
   }
 }
