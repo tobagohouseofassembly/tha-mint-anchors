@@ -4,7 +4,7 @@
   "entries": 0,
   "chainOk": true,
   "chainCheckedAt": "2026-12-08T19:20:21.274Z",
-  "anchoredAt": "2026-12-08T20:00:21.359Z",
+  "anchoredAt": "2026-12-08T20:10:21.475Z",
   "signatureHead": {
     "headSeq": 22158,
     "headHash": "985d0f23ee3d3d714e94e54fb17a690ed402cd2af5304d0207625de2ca6765a5",
@@ -23,7 +23,7 @@
   },
   "kind": "light",
   "code": {
-    "commit": "61a5b46ee4beeb6842e7187609cae8b3d415f357",
-    "deployment": "dpl_H7ccAqccw9hgkR5gDBC5jTazmJLw"
+    "commit": "6a59e26a2bc59e62a2003664eaa2425f870f2dd1",
+    "deployment": "dpl_BATF33onWZaMWGFpGAvWLXTciQTA"
   }
 }
