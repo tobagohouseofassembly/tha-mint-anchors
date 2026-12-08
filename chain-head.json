@@ -1,29 +1,45 @@
 {
-  "headSeq": 19699,
-  "headHash": "69eda07fb2b85dd16baecf4347bfbdb5af1de29d40d8c6330408c7b29f0cc8e7",
-  "entries": 0,
+  "headSeq": 19734,
+  "headHash": "09010b9af064b2146b6e492f2bd975598552402e46de0e4c3416c39ea1d3de56",
+  "entries": 19727,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-08T16:20:21.225Z",
-  "anchoredAt": "2026-12-08T17:10:21.282Z",
+  "chainCheckedAt": "2026-12-08T17:20:21.827Z",
+  "anchoredAt": "2026-12-08T17:20:21.827Z",
   "signatureHead": {
-    "headSeq": 22055,
-    "headHash": "ab9454a233dee6e887ee77fa9822bb7b70e26138ae8e45a246f8bd824cd511fb",
-    "entries": 0,
+    "headSeq": 22091,
+    "headHash": "777c630d1fe5ba26c3209e17715d7f3d218b0f656ffa9b67b226b7b1918dde3e",
+    "entries": 20711,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 19733,
-      "hash": "d114bd12b679b953ba099e5313b4251ebbab513e92393da55a0e712779897d32"
+      "seq": 19734,
+      "hash": "09010b9af064b2146b6e492f2bd975598552402e46de0e4c3416c39ea1d3de56"
     },
     "signatures": {
-      "seq": 22090,
-      "hash": "e58d63ead2658a3d1af638bdc4ec292ee4b2110a9552273f24be0b3990630eaf"
+      "seq": 22091,
+      "hash": "777c630d1fe5ba26c3209e17715d7f3d218b0f656ffa9b67b226b7b1918dde3e"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "09010b9af064b2146b6e492f2bd975598552402e46de0e4c3416c39ea1d3de56|777c630d1fe5ba26c3209e17715d7f3d218b0f656ffa9b67b226b7b1918dde3e|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "1d2ddf2b5b0529f685931cc667acec9186b6b959",
-    "deployment": "dpl_Bsc38HL7G2KLsyivU4gyoJi5hRfp"
+    "commit": "9c317ea5103a469d2c2ee475ae7e3d1e4319450c",
+    "deployment": "dpl_5oJygCBHZJ3KS4QkJ8Zez4oSToav"
   }
 }
