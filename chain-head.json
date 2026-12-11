@@ -4,7 +4,7 @@
   "entries": 0,
   "chainOk": true,
   "chainCheckedAt": "2026-12-11T12:20:21.241Z",
-  "anchoredAt": "2026-12-11T13:00:21.257Z",
+  "anchoredAt": "2026-12-11T13:10:21.350Z",
   "signatureHead": {
     "headSeq": 23083,
     "headHash": "4bfdc5b24bb6c08c0c416489a02e1bc83dcbf1c2afb18cf66b0810aa72282b66",
@@ -13,12 +13,12 @@
   },
   "tip": {
     "documents": {
-      "seq": 20360,
-      "hash": "cbba7cccddf2a8d1e24dba76c5b012fa2b6e82ac00687028f26a83eb98399429"
+      "seq": 20364,
+      "hash": "3ad9321913056faec1c62e14e5dbffd687d2f65e1c444c2ab3478f1c1f3c5aba"
     },
     "signatures": {
-      "seq": 23083,
-      "hash": "4bfdc5b24bb6c08c0c416489a02e1bc83dcbf1c2afb18cf66b0810aa72282b66"
+      "seq": 23093,
+      "hash": "054bac8cb00d78b7f290925cd8fbcbc5448cc7be3d3e74bde26afbfde613dc56"
     }
   },
   "kind": "light",
