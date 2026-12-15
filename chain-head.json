@@ -1,29 +1,45 @@
 {
-  "headSeq": 21651,
-  "headHash": "c27e60a65dea8f0acf83fc3edea1c7aad2be6784c658a0b5c350b98dafe18085",
-  "entries": 0,
+  "headSeq": 21679,
+  "headHash": "8f188876d9535d0e63278ba642ff7adde197698cdad1b251dc0d2cd6dbf1ac40",
+  "entries": 21672,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-15T20:20:21.492Z",
-  "anchoredAt": "2026-12-15T21:10:21.315Z",
+  "chainCheckedAt": "2026-12-15T21:20:22.074Z",
+  "anchoredAt": "2026-12-15T21:20:22.074Z",
   "signatureHead": {
-    "headSeq": 24599,
-    "headHash": "32f96fee14d679c1d229911897d99bae41f2004a20c4224c48a225a1a6454b33",
-    "entries": 0,
+    "headSeq": 24627,
+    "headHash": "5bb1dea4bd618a6b81c4c683ce9ed4e08bb16190a1ddcfbbd906681f25aff8af",
+    "entries": 23195,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 21675,
-      "hash": "dd9ff3e08eb9880d883f0615cf53b766045348f59d48d337078e8b03d311c3cb"
+      "seq": 21679,
+      "hash": "8f188876d9535d0e63278ba642ff7adde197698cdad1b251dc0d2cd6dbf1ac40"
     },
     "signatures": {
-      "seq": 24623,
-      "hash": "993b8975e07fd5f87d5e4ac23100c450c065a472a45f47cf32e510e316b0a7dd"
+      "seq": 24627,
+      "hash": "5bb1dea4bd618a6b81c4c683ce9ed4e08bb16190a1ddcfbbd906681f25aff8af"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "8f188876d9535d0e63278ba642ff7adde197698cdad1b251dc0d2cd6dbf1ac40|5bb1dea4bd618a6b81c4c683ce9ed4e08bb16190a1ddcfbbd906681f25aff8af|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "88822350cf09cc67993d328ed5fba7d8253352df",
-    "deployment": "dpl_GUBtNL6a1Th1uAcCSc9TkdnjMxxu"
+    "commit": "c40aafcbfd40a59fb232aad9cd06824c1f08077d",
+    "deployment": "dpl_BhQjWovqq93XHK3AewsJuHULMeDM"
   }
 }
