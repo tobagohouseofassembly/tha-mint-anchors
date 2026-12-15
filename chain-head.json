@@ -1,29 +1,45 @@
 {
-  "headSeq": 21424,
-  "headHash": "a937677fb66e621dd99927769faac0e6163fa66508a149ef2e13655769eaaedc",
-  "entries": 0,
+  "headSeq": 21459,
+  "headHash": "66027d11d4ad5b957c1ac2c8ab77d832dfa72fac050b9fd5c9ef15447d2a0dc0",
+  "entries": 21452,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-15T16:20:21.442Z",
-  "anchoredAt": "2026-12-15T17:10:21.497Z",
+  "chainCheckedAt": "2026-12-15T17:20:21.513Z",
+  "anchoredAt": "2026-12-15T17:20:21.513Z",
   "signatureHead": {
-    "headSeq": 24273,
-    "headHash": "83083a6b928944b42d43567937bd104c05bd70fc2c4d877846639366aab9e41c",
-    "entries": 0,
+    "headSeq": 24413,
+    "headHash": "485917d4eda132cc11777178274655e45e467752c49a77de55e9d83d67f78b23",
+    "entries": 22985,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 21453,
-      "hash": "0926aacbfb70b6c53010f80dfed585a1b1819fdbd60c99a65fd2bcf224f4e86b"
+      "seq": 21459,
+      "hash": "66027d11d4ad5b957c1ac2c8ab77d832dfa72fac050b9fd5c9ef15447d2a0dc0"
     },
     "signatures": {
-      "seq": 24399,
-      "hash": "2f003264c81f5f81d533a6fa329309f21a8a773cd7c7eaf16c43c97000dbc719"
+      "seq": 24413,
+      "hash": "485917d4eda132cc11777178274655e45e467752c49a77de55e9d83d67f78b23"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "66027d11d4ad5b957c1ac2c8ab77d832dfa72fac050b9fd5c9ef15447d2a0dc0|485917d4eda132cc11777178274655e45e467752c49a77de55e9d83d67f78b23|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "1b00a4534fc45e06d6f8337f8d79de91788fb3c1",
-    "deployment": "dpl_2p1ZTuTXrxkpigwXpNWnp31GFrCY"
+    "commit": "68c32a23c094e3d5e0ff2ab10d247f3daf2c04b6",
+    "deployment": "dpl_Bhibt4jimThDirKfngjFmvDta5dD"
   }
 }
