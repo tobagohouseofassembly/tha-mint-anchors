@@ -1,29 +1,45 @@
 {
-  "headSeq": 22310,
-  "headHash": "75713b925d69503f8cad5cfa3cc40c047e4bd536d82adcdf223a6710d882d15f",
-  "entries": 0,
+  "headSeq": 22351,
+  "headHash": "568f236b837bf8c32f33b9b18c0fbc95de0129499dd6b79d1650528df589550b",
+  "entries": 22344,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-16T17:20:21.424Z",
-  "anchoredAt": "2026-12-16T18:10:21.284Z",
+  "chainCheckedAt": "2026-12-16T18:20:21.287Z",
+  "anchoredAt": "2026-12-16T18:20:21.287Z",
   "signatureHead": {
-    "headSeq": 25309,
-    "headHash": "56af65558745d36762d629722dbab371089cbd619ee0805c82a3d8bffbc8f5e8",
-    "entries": 0,
+    "headSeq": 25364,
+    "headHash": "850d111cdb3ba5976861d13c680a81858e7c8ddcf3be90e9991082e64097cdb0",
+    "entries": 23907,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 22347,
-      "hash": "05f25ea38b645e70badd01e17ab5ededfd5e1a9aa354d225d9589cefab64dc6d"
+      "seq": 22351,
+      "hash": "568f236b837bf8c32f33b9b18c0fbc95de0129499dd6b79d1650528df589550b"
     },
     "signatures": {
-      "seq": 25360,
-      "hash": "7dde9307112b3cbf54e48e7a6bf0a3e6d5905cfc295b132d4f7ab159b92a9f77"
+      "seq": 25364,
+      "hash": "850d111cdb3ba5976861d13c680a81858e7c8ddcf3be90e9991082e64097cdb0"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "568f236b837bf8c32f33b9b18c0fbc95de0129499dd6b79d1650528df589550b|850d111cdb3ba5976861d13c680a81858e7c8ddcf3be90e9991082e64097cdb0|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "4785aa9beec8066779bd9ec623cc22d76c3e2256",
-    "deployment": "dpl_5G4UCasGXSLPavM66eAtcxxVMU2G"
+    "commit": "25c939313738cce3cf5a2fd6a8a87858df099395",
+    "deployment": "dpl_B64vLUxkULeJvVqjfHAZogZhwZNw"
   }
 }
