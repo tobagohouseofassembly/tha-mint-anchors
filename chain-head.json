@@ -1,29 +1,45 @@
 {
-  "headSeq": 21926,
-  "headHash": "e3f8c94015baa617ee9baa75d1b6e46da6c04f1c809efe3a601ea3b2dd8584a4",
-  "entries": 0,
+  "headSeq": 21952,
+  "headHash": "5e0576c5fb7d977c1cc2284cc244514be750229ed7f5aa970120ddfba0d4753a",
+  "entries": 21945,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-16T06:20:21.395Z",
-  "anchoredAt": "2026-12-16T07:10:21.646Z",
+  "chainCheckedAt": "2026-12-16T07:20:21.527Z",
+  "anchoredAt": "2026-12-16T07:20:21.527Z",
   "signatureHead": {
-    "headSeq": 24858,
-    "headHash": "1514d7f88028bb72dc9d17870391d96bd175a02406b642a866a10e4dc51652fd",
-    "entries": 0,
+    "headSeq": 24882,
+    "headHash": "41dd552320ca908479c13a5be47d9fd06aed938748c3c56f0c906273cad5feaf",
+    "entries": 23450,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 21946,
-      "hash": "b6e81033a70c69ba2e86586a7a60aa2d376ebca7a9afcfc81f19bea0628c239e"
+      "seq": 21952,
+      "hash": "5e0576c5fb7d977c1cc2284cc244514be750229ed7f5aa970120ddfba0d4753a"
     },
     "signatures": {
-      "seq": 24878,
-      "hash": "55ee91492188b99d5472af2f6a07fe4cf3cd6ac9d8183f69ad80362d13cbe84f"
+      "seq": 24882,
+      "hash": "41dd552320ca908479c13a5be47d9fd06aed938748c3c56f0c906273cad5feaf"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "5e0576c5fb7d977c1cc2284cc244514be750229ed7f5aa970120ddfba0d4753a|41dd552320ca908479c13a5be47d9fd06aed938748c3c56f0c906273cad5feaf|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "677134ca5bd68635fbb3044625bcbce510eacd9b",
-    "deployment": "dpl_9u4feNE7SVNjYHBozwrjQ84Vok3t"
+    "commit": "7cd6f16592995778b1700e7fbfea013f10e82046",
+    "deployment": "dpl_2VTW3dBkEiLkVVJeKJnifKahnVHv"
   }
 }
