@@ -1,29 +1,45 @@
 {
-  "headSeq": 22810,
-  "headHash": "441a581c81bcbef3c928125b6500e783f084234e9d63182c33215f5f0b994852",
-  "entries": 0,
+  "headSeq": 22834,
+  "headHash": "64b6c7d73dcd881b16a405452026ba526cf03d3ed9c1e365b2326e7f9e1c2b8d",
+  "entries": 22827,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-17T11:20:21.300Z",
-  "anchoredAt": "2026-12-17T12:10:21.385Z",
+  "chainCheckedAt": "2026-12-17T12:20:21.568Z",
+  "anchoredAt": "2026-12-17T12:20:21.568Z",
   "signatureHead": {
-    "headSeq": 25810,
-    "headHash": "2b69788e99d3053ace8fa2c0b432372c17bde8aa11e88ebc835a26e9de179db9",
-    "entries": 0,
+    "headSeq": 25834,
+    "headHash": "84559d310b60719f0426567c73d6255639da808a28d260f5fd86f42edd70d08c",
+    "entries": 24377,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 22830,
-      "hash": "532cea4c274c9f4945e40e3c13864cb10e85870785ce2696b333205df313e127"
+      "seq": 22834,
+      "hash": "64b6c7d73dcd881b16a405452026ba526cf03d3ed9c1e365b2326e7f9e1c2b8d"
     },
     "signatures": {
-      "seq": 25830,
-      "hash": "d0d7156f466adc7c38223a713d012dafe46f568ce17f3e7fb6c373c5767c5c4f"
+      "seq": 25834,
+      "hash": "84559d310b60719f0426567c73d6255639da808a28d260f5fd86f42edd70d08c"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "64b6c7d73dcd881b16a405452026ba526cf03d3ed9c1e365b2326e7f9e1c2b8d|84559d310b60719f0426567c73d6255639da808a28d260f5fd86f42edd70d08c|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "77db48f543e897ef65e1223e9440ca0af7fe7ab2",
-    "deployment": "dpl_FsXDmJMG1kJVsGiWKPuN5ioJBmd5"
+    "commit": "84c7684d64cb1444a21ba3ffbc760161cce187b2",
+    "deployment": "dpl_EeNnjsdfuZffaXofpxAnE1Z1iYj1"
   }
 }
