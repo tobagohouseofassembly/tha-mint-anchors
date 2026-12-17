@@ -1,29 +1,45 @@
 {
-  "headSeq": 23169,
-  "headHash": "1b011bb4690f12e2c46972cd23c01cb4cacaaa5fb9afef77a1b03d17f52d6930",
-  "entries": 0,
+  "headSeq": 23201,
+  "headHash": "80600c2a484b21c04a7efdf1023cfe91eb21c90abd7376763cb8287f2b6d18d3",
+  "entries": 23194,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-17T19:20:21.495Z",
-  "anchoredAt": "2026-12-17T20:10:21.568Z",
+  "chainCheckedAt": "2026-12-17T20:20:21.683Z",
+  "anchoredAt": "2026-12-17T20:20:21.683Z",
   "signatureHead": {
-    "headSeq": 26461,
-    "headHash": "fb40f06ceafc89cfd2f43326f56952b6d1fc584a0931fccce6b49d5fe1f5091a",
-    "entries": 0,
+    "headSeq": 26499,
+    "headHash": "b28b4ee286d3c3ced84c343a3e3648e6ca829f1df4c90039ea7eef43efbeeb73",
+    "entries": 25004,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 23195,
-      "hash": "23e3d4cdbc7a78f6c46ee883b97468aefd239254925638e3919d6a64bde7095b"
+      "seq": 23201,
+      "hash": "80600c2a484b21c04a7efdf1023cfe91eb21c90abd7376763cb8287f2b6d18d3"
     },
     "signatures": {
-      "seq": 26495,
-      "hash": "02ab704bd7c64eb560ca6eb52b0ba0978da7e821bc17fd2e04f6f0850618848b"
+      "seq": 26499,
+      "hash": "b28b4ee286d3c3ced84c343a3e3648e6ca829f1df4c90039ea7eef43efbeeb73"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "80600c2a484b21c04a7efdf1023cfe91eb21c90abd7376763cb8287f2b6d18d3|b28b4ee286d3c3ced84c343a3e3648e6ca829f1df4c90039ea7eef43efbeeb73|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "d5df13afb449d59e3911225975f3e2d7073b6636",
-    "deployment": "dpl_5mZKppjhkLjKZub1ayMPD59yCZ4r"
+    "commit": "3dc737d731a6133e10d5c01addede0753a511b7a",
+    "deployment": "dpl_A4Z1UPADeEwhbqUQGxvBKN5m7ZGs"
   }
 }
