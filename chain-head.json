@@ -1,29 +1,45 @@
 {
-  "headSeq": 22890,
-  "headHash": "c6477b85e4d89dedfbd5ec3b2fa5d92ba18f8261c405cb1faf6a3664512c8f39",
-  "entries": 0,
+  "headSeq": 22946,
+  "headHash": "5519ebf4266567aa7d7362687ffe2e777e36a1defb5ec270e797d29b9f406990",
+  "entries": 22939,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-17T14:20:21.420Z",
-  "anchoredAt": "2026-12-17T15:10:21.468Z",
+  "chainCheckedAt": "2026-12-17T15:20:21.533Z",
+  "anchoredAt": "2026-12-17T15:20:21.533Z",
   "signatureHead": {
-    "headSeq": 25927,
-    "headHash": "0db3dfa715570660c5ec81848e19fb142c69f4b50554c7b1e0d3f38cdb9771e6",
-    "entries": 0,
+    "headSeq": 26000,
+    "headHash": "b28ada544d004b565fe9b23ee95e0ebb6386cd03bb28a2f60e4ae913b1d320d5",
+    "entries": 24533,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 22940,
-      "hash": "3fa86dbaba9a9d3fb1051fe64de3977709a31320e2d38ae24c796498d0f9541e"
+      "seq": 22946,
+      "hash": "5519ebf4266567aa7d7362687ffe2e777e36a1defb5ec270e797d29b9f406990"
     },
     "signatures": {
-      "seq": 25984,
-      "hash": "63cc5ecba9725277bdb9663ab019baa26d26c85c2f6e37e470a3708218e20b35"
+      "seq": 26000,
+      "hash": "b28ada544d004b565fe9b23ee95e0ebb6386cd03bb28a2f60e4ae913b1d320d5"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "5519ebf4266567aa7d7362687ffe2e777e36a1defb5ec270e797d29b9f406990|b28ada544d004b565fe9b23ee95e0ebb6386cd03bb28a2f60e4ae913b1d320d5|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "8fbf138ee7f923aba2535edf4b332c77da6f339d",
-    "deployment": "dpl_A5QqaceGyzry16KvQHAe3D7N8Nyh"
+    "commit": "bcf5d70654c0843d9eea21d77b3b5dc691cf0272",
+    "deployment": "dpl_432yugAzw2AN9kaxtHEvhvZzWJB2"
   }
 }
