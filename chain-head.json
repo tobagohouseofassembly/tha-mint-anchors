@@ -1,29 +1,45 @@
 {
-  "headSeq": 23121,
-  "headHash": "1c2f9e7fc33e25cc34a90505a9a703ec371a574d929db33c96efe2d06f556fc2",
-  "entries": 0,
+  "headSeq": 23169,
+  "headHash": "1b011bb4690f12e2c46972cd23c01cb4cacaaa5fb9afef77a1b03d17f52d6930",
+  "entries": 23162,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-17T18:20:21.275Z",
-  "anchoredAt": "2026-12-17T19:10:21.776Z",
+  "chainCheckedAt": "2026-12-17T19:20:21.495Z",
+  "anchoredAt": "2026-12-17T19:20:21.495Z",
   "signatureHead": {
-    "headSeq": 26380,
-    "headHash": "40ac6635d3f5f3f3e319abd8ef1581de3aa18b59c08aebbfc75f8d9b1e55a602",
-    "entries": 0,
+    "headSeq": 26461,
+    "headHash": "fb40f06ceafc89cfd2f43326f56952b6d1fc584a0931fccce6b49d5fe1f5091a",
+    "entries": 24966,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 23164,
-      "hash": "3c62cf80a3a0a9fc7ccd5b03091fd659cedbd7d6491ecb5e7dccb3f88d68dea6"
+      "seq": 23169,
+      "hash": "1b011bb4690f12e2c46972cd23c01cb4cacaaa5fb9afef77a1b03d17f52d6930"
     },
     "signatures": {
-      "seq": 26456,
-      "hash": "b4989c3e20b040c6ca44bd201794b019602d72f432890fd0f1b9c2ee951492e4"
+      "seq": 26461,
+      "hash": "fb40f06ceafc89cfd2f43326f56952b6d1fc584a0931fccce6b49d5fe1f5091a"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "1b011bb4690f12e2c46972cd23c01cb4cacaaa5fb9afef77a1b03d17f52d6930|fb40f06ceafc89cfd2f43326f56952b6d1fc584a0931fccce6b49d5fe1f5091a|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "61c6280c8a4485f0ca8fd365bc691c929c5a72f7",
-    "deployment": "dpl_2UQKnntH9pL2r45rAnAhrFKCHhQc"
+    "commit": "46dafdf9830f12f6d1e35510296a20f8e28184a0",
+    "deployment": "dpl_6W9UfjQ9iB5CWip1cfChkfmbuBwn"
   }
 }
