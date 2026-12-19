@@ -1,29 +1,45 @@
 {
-  "headSeq": 24700,
-  "headHash": "31d9f8768175923c249361cb733a94d44b33b55fa7fc6a638dd7d9d49f414278",
-  "entries": 0,
+  "headSeq": 24724,
+  "headHash": "5b66176003fd5179107b3385e20fea014b334ecc0e67130e8210bc2e93c31a98",
+  "entries": 24717,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-19T22:20:21.464Z",
-  "anchoredAt": "2026-12-19T23:10:21.654Z",
+  "chainCheckedAt": "2026-12-19T23:20:21.366Z",
+  "anchoredAt": "2026-12-19T23:20:21.366Z",
   "signatureHead": {
-    "headSeq": 28390,
-    "headHash": "68c9d4ba5778fa79c019f820e0018ee0764222118cab19bd8d8b1231ec91b4b2",
-    "entries": 0,
+    "headSeq": 28414,
+    "headHash": "2b0b6b6c2e1d05df16ff0afbb07c2f320c5370cfa9c4b42d2c9995c9fa8f5461",
+    "entries": 26906,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 24720,
-      "hash": "ba75bbeee0f0d79b5c6f2c6248d2d8543cb2dafe7a1ca0f1116e02fe76ae8366"
+      "seq": 24724,
+      "hash": "5b66176003fd5179107b3385e20fea014b334ecc0e67130e8210bc2e93c31a98"
     },
     "signatures": {
-      "seq": 28410,
-      "hash": "9dae79ba6b416b0fd394ae3a13d61e5ca0d87552062c5c2b4d4124a6f5396d83"
+      "seq": 28414,
+      "hash": "2b0b6b6c2e1d05df16ff0afbb07c2f320c5370cfa9c4b42d2c9995c9fa8f5461"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "5b66176003fd5179107b3385e20fea014b334ecc0e67130e8210bc2e93c31a98|2b0b6b6c2e1d05df16ff0afbb07c2f320c5370cfa9c4b42d2c9995c9fa8f5461|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "9b3f2e83935bc2043a6f3c2af9183e200609263e",
-    "deployment": "dpl_J7oUGmUAgKhrkqenEbhoZzanhahe"
+    "commit": "7123e0147d1fa8a8461ae92e8b9274c6cb59d2ed",
+    "deployment": "dpl_G22ybsk9oSfLng4CRf7UrzPytaf4"
   }
 }
