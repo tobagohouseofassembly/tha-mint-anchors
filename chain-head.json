@@ -1,29 +1,45 @@
 {
-  "headSeq": 25720,
-  "headHash": "c1a306a9a3ca27150397ad0a3714268b47699f382d2d0175343854aba16e0057",
-  "entries": 0,
+  "headSeq": 25746,
+  "headHash": "021946031489a12e57266c1cc1ae219c38923f93ac10764f2a11661c58086f9f",
+  "entries": 25739,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-21T15:20:21.267Z",
-  "anchoredAt": "2026-12-21T16:10:21.437Z",
+  "chainCheckedAt": "2026-12-21T16:20:22.048Z",
+  "anchoredAt": "2026-12-21T16:20:22.048Z",
   "signatureHead": {
-    "headSeq": 29410,
-    "headHash": "79d909b26fff0bfd8ea39a72d732243d92a9300109ab4de65b078febffeadae7",
-    "entries": 0,
+    "headSeq": 29446,
+    "headHash": "9310645bf0ff2d44700173e2888a25f16cd63b15e0a023c099dda9503e464c7b",
+    "entries": 27935,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 25742,
-      "hash": "d9827e3c02937f90f194bc4d7acfb3c99b22d18661a7d74251b209c2add079af"
+      "seq": 25746,
+      "hash": "021946031489a12e57266c1cc1ae219c38923f93ac10764f2a11661c58086f9f"
     },
     "signatures": {
-      "seq": 29442,
-      "hash": "cf92046f12b034aa86488bce40332b03fda3cc7bc31e88034e918ea1408cfae8"
+      "seq": 29446,
+      "hash": "9310645bf0ff2d44700173e2888a25f16cd63b15e0a023c099dda9503e464c7b"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "021946031489a12e57266c1cc1ae219c38923f93ac10764f2a11661c58086f9f|9310645bf0ff2d44700173e2888a25f16cd63b15e0a023c099dda9503e464c7b|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "2f36693e82feab1319cc2be531b7e232c9febe9e",
-    "deployment": "dpl_GbRmdR4Go46kh1jwK7oytfbATEXg"
+    "commit": "8032ca3dc264c982ad49ccabafd7d049989ed266",
+    "deployment": "dpl_6LbDoVXx6XeuMwrnkQpaZbJbY6sy"
   }
 }
