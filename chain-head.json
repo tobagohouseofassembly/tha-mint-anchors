@@ -1,29 +1,45 @@
 {
-  "headSeq": 25635,
-  "headHash": "4983f151120b8fff3656ff1c220205bc5d54a8267dc1bc84ee890c88ad65f23d",
-  "entries": 0,
+  "headSeq": 25666,
+  "headHash": "00feb027c18d40f9a04aa909ff2f2808869669e544fb0581ed6dd5d2a7ae2ae3",
+  "entries": 25659,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-21T12:20:21.383Z",
-  "anchoredAt": "2026-12-21T13:10:21.447Z",
+  "chainCheckedAt": "2026-12-21T13:20:21.327Z",
+  "anchoredAt": "2026-12-21T13:20:21.327Z",
   "signatureHead": {
-    "headSeq": 29303,
-    "headHash": "9573601d860a6699db6e2c7ecb64f97c95ad18863412a63263627ed95b03ab94",
-    "entries": 0,
+    "headSeq": 29327,
+    "headHash": "dc865dc1122b5ded8dccb49fc46816a31adc48737a029ad45b4387b2651e21a2",
+    "entries": 27819,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 25658,
-      "hash": "8dd6a9e494f6760ceda3baba5ea3e3d29c9757a467ec98caebdaed78937cfa48"
+      "seq": 25666,
+      "hash": "00feb027c18d40f9a04aa909ff2f2808869669e544fb0581ed6dd5d2a7ae2ae3"
     },
     "signatures": {
-      "seq": 29323,
-      "hash": "68b7eb84c641b2c55cf5fd489e4b60de95472b2db9a668dc0c285889a4855e8e"
+      "seq": 29327,
+      "hash": "dc865dc1122b5ded8dccb49fc46816a31adc48737a029ad45b4387b2651e21a2"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "00feb027c18d40f9a04aa909ff2f2808869669e544fb0581ed6dd5d2a7ae2ae3|dc865dc1122b5ded8dccb49fc46816a31adc48737a029ad45b4387b2651e21a2|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "58523c6c5c1c385de8e479e1314e7c4d82fdfa6e",
-    "deployment": "dpl_DE2FW9yQEoBVU5gvgYTwQQ9AemJB"
+    "commit": "079712f5c0e21776059de2e2a891a54084a6bf46",
+    "deployment": "dpl_GeZ2tSLVN55SwDLK9eh29n3rgV4u"
   }
 }
