@@ -1,29 +1,45 @@
 {
-  "headSeq": 26615,
-  "headHash": "cb683421816c7a9c83535d1cd60fd19cda991eac555d7efa6e3cb7731cb14401",
-  "entries": 0,
+  "headSeq": 26645,
+  "headHash": "7b482fbfa156f1eec7bc9d2061bdd4a24f10153b87fea3f2071bacbda8c28283",
+  "entries": 26638,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-22T21:20:21.229Z",
-  "anchoredAt": "2026-12-22T22:10:21.328Z",
+  "chainCheckedAt": "2026-12-22T22:20:21.390Z",
+  "anchoredAt": "2026-12-22T22:20:21.390Z",
   "signatureHead": {
-    "headSeq": 30408,
-    "headHash": "4399f86b1e83bd72ce83428c8be796df5affb436538fdfa199af78b52eea96d5",
-    "entries": 0,
+    "headSeq": 30432,
+    "headHash": "7f816a3fdfe04ff9bf9100b1642ee7a03e23c6c9e873b72845c9770287af8b7b",
+    "entries": 28890,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 26639,
-      "hash": "8c5c0d6a58b0352b9454370e4d0ecc71ce231afcb2b6db23e16f332ea7072e9f"
+      "seq": 26645,
+      "hash": "7b482fbfa156f1eec7bc9d2061bdd4a24f10153b87fea3f2071bacbda8c28283"
     },
     "signatures": {
-      "seq": 30428,
-      "hash": "2c1a149c49e1511163a61dafd84176d55071c2d1574f919844bfc6ac6224ffc2"
+      "seq": 30432,
+      "hash": "7f816a3fdfe04ff9bf9100b1642ee7a03e23c6c9e873b72845c9770287af8b7b"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "7b482fbfa156f1eec7bc9d2061bdd4a24f10153b87fea3f2071bacbda8c28283|7f816a3fdfe04ff9bf9100b1642ee7a03e23c6c9e873b72845c9770287af8b7b|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "289b2fafbb165f3fcf3ddb1295b6f6ed0ea770ea",
-    "deployment": "dpl_GDRapLtbz1xe5GntaKt8j9GrUzin"
+    "commit": "f005673b9f2af33a690b176781950d7eb9178a98",
+    "deployment": "dpl_HhKz5bRdTNYnPkqQBhHzJ26va8YW"
   }
 }
