@@ -1,27 +1,43 @@
 {
-  "headSeq": 26155,
-  "headHash": "7b032b243443fa02bab76460b1522f836498e99a614da4693f42de260b4e74e6",
-  "entries": 0,
+  "headSeq": 26179,
+  "headHash": "99dc2a483d2a87cb85b81d46d3dcb157d625f37d34fceb983277cfb25b33994a",
+  "entries": 26172,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-22T06:20:21.344Z",
-  "anchoredAt": "2026-12-22T07:10:21.367Z",
+  "chainCheckedAt": "2026-12-22T07:20:21.209Z",
+  "anchoredAt": "2026-12-22T07:20:21.209Z",
   "signatureHead": {
-    "headSeq": 29900,
-    "headHash": "e7f05b3271d8c44d1a1cbecd3197a773321178b6f431b905a618a6a95e7497ca",
-    "entries": 0,
+    "headSeq": 29924,
+    "headHash": "12ab9681b0650cdfc511eb654f8f88fe9279f53263b01134c2d8e5776e04ba23",
+    "entries": 28410,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 26175,
-      "hash": "61b1f6bbe477eb0356260b8aa82d663f10be6b8763bbf152e6dc15ede0d7d247"
+      "seq": 26179,
+      "hash": "99dc2a483d2a87cb85b81d46d3dcb157d625f37d34fceb983277cfb25b33994a"
     },
     "signatures": {
-      "seq": 29920,
-      "hash": "5569e36c933b2fa74f46bdef54580a5cc6d22147f775ac60f05ea9fa748606bd"
+      "seq": 29924,
+      "hash": "12ab9681b0650cdfc511eb654f8f88fe9279f53263b01134c2d8e5776e04ba23"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "99dc2a483d2a87cb85b81d46d3dcb157d625f37d34fceb983277cfb25b33994a|12ab9681b0650cdfc511eb654f8f88fe9279f53263b01134c2d8e5776e04ba23|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
     "commit": "a9e6b022be7030055d8fb116893c59901bc439d8",
     "deployment": "dpl_3VWuX8sm7EvFR8G3wBKWKLyaJbLe"
