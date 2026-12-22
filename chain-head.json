@@ -1,29 +1,45 @@
 {
-  "headSeq": 26398,
-  "headHash": "476d2456b671e2f843062606fa8ade576d12df3d980433420d53e3e5141e9cde",
-  "entries": 0,
+  "headSeq": 26433,
+  "headHash": "a7aeb210552a1f25d94baf00bf4f478d2bd2081213a1ee1831a839f135ac7a81",
+  "entries": 26426,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-22T15:20:21.363Z",
-  "anchoredAt": "2026-12-22T16:10:21.722Z",
+  "chainCheckedAt": "2026-12-22T16:20:21.575Z",
+  "anchoredAt": "2026-12-22T16:20:21.575Z",
   "signatureHead": {
-    "headSeq": 30147,
-    "headHash": "e0cfc7eafa35bf27b9ce75956d5123dddd5c83d85600691de0d685842824d418",
-    "entries": 0,
+    "headSeq": 30175,
+    "headHash": "ca21097f7bead6b75a792723800e6ca84f170963f335d21abb03bb426f537e81",
+    "entries": 28654,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 26424,
-      "hash": "f43019310a04bc48ab289f58bfa3a8d3baab25d2416cd2036b75de89209e3c5c"
+      "seq": 26433,
+      "hash": "a7aeb210552a1f25d94baf00bf4f478d2bd2081213a1ee1831a839f135ac7a81"
     },
     "signatures": {
-      "seq": 30169,
-      "hash": "c86ed207ac8678e01ed7837aa9e25bb56f4df6effca3aa33139a1cf430769681"
+      "seq": 30175,
+      "hash": "ca21097f7bead6b75a792723800e6ca84f170963f335d21abb03bb426f537e81"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "a7aeb210552a1f25d94baf00bf4f478d2bd2081213a1ee1831a839f135ac7a81|ca21097f7bead6b75a792723800e6ca84f170963f335d21abb03bb426f537e81|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "a028b96eaefb80c8683631088d4829c7600c1aa4",
-    "deployment": "dpl_9zt4nFDvBaPtbVyBVg3yGHtTo9QM"
+    "commit": "a29a41bc8e0859e90c3d7e549a80bf41d97ff7b9",
+    "deployment": "dpl_HdbEPho3e4VSLMFbcBRYqXQUQRad"
   }
 }
