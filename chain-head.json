@@ -1,29 +1,45 @@
 {
-  "headSeq": 27027,
-  "headHash": "83e8d067a3877d1ab543d65643bd94e6c011f6b34d08a98dfef41345d9b7fd84",
-  "entries": 0,
+  "headSeq": 27093,
+  "headHash": "2209c54a8db3da0befe1807532c2c8d7b84f0e9cb6296b13bb98c7577f5dee58",
+  "entries": 27086,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-23T13:20:21.320Z",
-  "anchoredAt": "2026-12-23T14:10:21.429Z",
+  "chainCheckedAt": "2026-12-23T14:20:21.738Z",
+  "anchoredAt": "2026-12-23T14:20:21.738Z",
   "signatureHead": {
-    "headSeq": 30809,
-    "headHash": "78e2493867ab46595a6ac0811a0277382db2929c95fb05f9200f898e452f5a76",
-    "entries": 0,
+    "headSeq": 30979,
+    "headHash": "66b61e724fc71ea76a4e613d8187bfccec4202dee0612ee32f9123131189bce8",
+    "entries": 29437,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 27085,
-      "hash": "eeefc10ce68c0caf55b2a7c6e8c5ee49ff7aaeffe0356cadad283a17d4a5af45"
+      "seq": 27093,
+      "hash": "2209c54a8db3da0befe1807532c2c8d7b84f0e9cb6296b13bb98c7577f5dee58"
     },
     "signatures": {
-      "seq": 30950,
-      "hash": "bcf62f5674cf0360b984e4d2d55e48f663d59b92b3188779bd60ebcf27519525"
+      "seq": 30979,
+      "hash": "66b61e724fc71ea76a4e613d8187bfccec4202dee0612ee32f9123131189bce8"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "2209c54a8db3da0befe1807532c2c8d7b84f0e9cb6296b13bb98c7577f5dee58|66b61e724fc71ea76a4e613d8187bfccec4202dee0612ee32f9123131189bce8|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "815e0a6e462e63d842eb8cfe8dd00ccdc836bf09",
-    "deployment": "dpl_Apiwnvq6yVkaA58GBjsZ42HxcNJv"
+    "commit": "5898176c2e843699a62220eb47bca12287bbc8ef",
+    "deployment": "dpl_AnrTVii4VqAvva5ht2poomT9ALJt"
   }
 }
