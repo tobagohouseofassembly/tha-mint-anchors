@@ -1,29 +1,45 @@
 {
-  "headSeq": 27269,
-  "headHash": "25bd790d24570314188f1b53b859514eb69c71ebc5597a45820e6545ef2a1ee9",
-  "entries": 0,
+  "headSeq": 27316,
+  "headHash": "8f07be0289cc71fb4a841118afdaf6f49a071ab17ca4b709b59dc0337a3f97dd",
+  "entries": 27309,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-23T17:20:21.347Z",
-  "anchoredAt": "2026-12-23T18:10:21.168Z",
+  "chainCheckedAt": "2026-12-23T18:20:21.231Z",
+  "anchoredAt": "2026-12-23T18:20:21.231Z",
   "signatureHead": {
-    "headSeq": 31193,
-    "headHash": "c79bfa05c0c51ebb0a20d802d0ac74c0e78c1317ccc9be401bdd67ea9ed34665",
-    "entries": 0,
+    "headSeq": 31246,
+    "headHash": "8db5d0194caa7a549f944e357071ddc66f8d59b1e8adfbc2008ccf35b79007f7",
+    "entries": 29698,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 27312,
-      "hash": "9f582992b073c7523851b458bb008f319b7668f871480cf07d2336b3cec9f264"
+      "seq": 27316,
+      "hash": "8f07be0289cc71fb4a841118afdaf6f49a071ab17ca4b709b59dc0337a3f97dd"
     },
     "signatures": {
-      "seq": 31242,
-      "hash": "f6c2d3af4971515cc929a7f2d01702f9169ffd79b9c946852d2f880f07f364cf"
+      "seq": 31246,
+      "hash": "8db5d0194caa7a549f944e357071ddc66f8d59b1e8adfbc2008ccf35b79007f7"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "8f07be0289cc71fb4a841118afdaf6f49a071ab17ca4b709b59dc0337a3f97dd|8db5d0194caa7a549f944e357071ddc66f8d59b1e8adfbc2008ccf35b79007f7|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "31a299e8ba06cdaff2d81133c4e37a5b07dbd508",
-    "deployment": "dpl_DBWALyz5dnbBGmfy3kiSANXJmyZ9"
+    "commit": "07c3ddca8eacb1dc5afad647c8e0e0ff360e0cc9",
+    "deployment": "dpl_8Ua9GWjob3yFksv7sbUYijL66NRV"
   }
 }
