@@ -1,29 +1,45 @@
 {
-  "headSeq": 27810,
-  "headHash": "e5009d3a3719793a759b2ed3342b1ca0d4b65f98ac288cacf994381f9e81e260",
-  "entries": 0,
+  "headSeq": 27836,
+  "headHash": "712ce6908c0343adc9951d81542ae15b260ad90883b64065f8b46ed8bde5d173",
+  "entries": 27829,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-24T13:20:21.414Z",
-  "anchoredAt": "2026-12-24T14:10:21.326Z",
+  "chainCheckedAt": "2026-12-24T14:20:21.543Z",
+  "anchoredAt": "2026-12-24T14:20:21.543Z",
   "signatureHead": {
-    "headSeq": 31728,
-    "headHash": "678c78155e93db07b41e0dc2073486c08200e0609ba24df9acc981984a98363d",
-    "entries": 0,
+    "headSeq": 31752,
+    "headHash": "00b6211ddd3e3c5697c3ad4cf3440877cc51b5a84532b127723e11dee3312998",
+    "entries": 30204,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 27832,
-      "hash": "692976536cb1483c788491ab9ceba034885d8c198429a9fe426f95066b58a7e1"
+      "seq": 27836,
+      "hash": "712ce6908c0343adc9951d81542ae15b260ad90883b64065f8b46ed8bde5d173"
     },
     "signatures": {
-      "seq": 31748,
-      "hash": "429a1b65fd51a398e653c111d931acb33739271803b5d600f63bba10e28878df"
+      "seq": 31752,
+      "hash": "00b6211ddd3e3c5697c3ad4cf3440877cc51b5a84532b127723e11dee3312998"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "712ce6908c0343adc9951d81542ae15b260ad90883b64065f8b46ed8bde5d173|00b6211ddd3e3c5697c3ad4cf3440877cc51b5a84532b127723e11dee3312998|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "d020666e9ad914a3ba06976119d24d8dee73fd07",
-    "deployment": "dpl_2y5SiceAu3GchgLon9GABFas8Nx6"
+    "commit": "43fcd861d3111fe1ac13f99b10883ccc4c7e7370",
+    "deployment": "dpl_APubMsbGFxpGRQdzJUiF7nqLGM3X"
   }
 }
