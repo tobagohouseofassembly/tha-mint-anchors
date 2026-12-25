@@ -1,29 +1,45 @@
 {
-  "headSeq": 28170,
-  "headHash": "c12feb610c6d84632a43acc7c757486da16748e0475872895a8b07d4851bc68c",
-  "entries": 0,
+  "headSeq": 28194,
+  "headHash": "71e3e50a513fbcd01243a3b1e17df1f3a64807beeeb1e42b7524b5b682378d9d",
+  "entries": 28187,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-25T03:20:21.304Z",
-  "anchoredAt": "2026-12-25T04:10:21.833Z",
+  "chainCheckedAt": "2026-12-25T04:20:21.245Z",
+  "anchoredAt": "2026-12-25T04:20:21.245Z",
   "signatureHead": {
-    "headSeq": 32068,
-    "headHash": "04ed86217bdc17c490b37dc9601bdd6591935b46ebcd8f46ee9dcefaea78a6f4",
-    "entries": 0,
+    "headSeq": 32092,
+    "headHash": "f29305a3c2c51ed10eabde4058e68091b0bd5fc470cbb34d3a15850d088ecda3",
+    "entries": 30544,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 28190,
-      "hash": "4e4ab514b7782f227a8c3118784223e0625ce04f2668a91e8e82709e433aab1e"
+      "seq": 28194,
+      "hash": "71e3e50a513fbcd01243a3b1e17df1f3a64807beeeb1e42b7524b5b682378d9d"
     },
     "signatures": {
-      "seq": 32088,
-      "hash": "32714bd8f64613a1edf76453405e63fef24505487865bc61ab7bc96d96e97066"
+      "seq": 32092,
+      "hash": "f29305a3c2c51ed10eabde4058e68091b0bd5fc470cbb34d3a15850d088ecda3"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "71e3e50a513fbcd01243a3b1e17df1f3a64807beeeb1e42b7524b5b682378d9d|f29305a3c2c51ed10eabde4058e68091b0bd5fc470cbb34d3a15850d088ecda3|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "9d35ca2e39317627c6e7c64a831dbac9da596147",
-    "deployment": "dpl_3AnEXsM9jp5Q269cCvfHnZqv9QZi"
+    "commit": "0cb8459f73a1e0355fea83e3ab568240cd1591cf",
+    "deployment": "dpl_C5Tw3kYU9Mp88ZjMYivC8zZj6kGU"
   }
 }
