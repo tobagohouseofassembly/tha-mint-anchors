@@ -1,29 +1,45 @@
 {
-  "headSeq": 29877,
-  "headHash": "5e6eb55fed07cb66e6a992938af7c1974b490c79afca2a808fdb49375d391512",
-  "entries": 0,
+  "headSeq": 29907,
+  "headHash": "6ec7c2e1958bd6e12f50d98ec97b21d597ed4f550c9f3559f7882edaa3af7faf",
+  "entries": 29900,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-28T00:20:21.510Z",
-  "anchoredAt": "2026-12-28T01:10:21.422Z",
+  "chainCheckedAt": "2026-12-28T01:20:21.702Z",
+  "anchoredAt": "2026-12-28T01:20:21.702Z",
   "signatureHead": {
-    "headSeq": 33729,
-    "headHash": "3b9165cff710f0f11b18ad16257115ef8c319ffb6949da4e5fd98f60c647935f",
-    "entries": 0,
+    "headSeq": 33753,
+    "headHash": "11d28441e333db12b063155f8f97c8229453f180e0240ae2d8faab05842cadc7",
+    "entries": 32205,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 29901,
-      "hash": "f17496e5410f46c233712a90268c41c312038545b67711a8efea238d78e39eb9"
+      "seq": 29907,
+      "hash": "6ec7c2e1958bd6e12f50d98ec97b21d597ed4f550c9f3559f7882edaa3af7faf"
     },
     "signatures": {
-      "seq": 33749,
-      "hash": "55f609a05815468ab1cdbc640fd813aa410f8606ac3f98d86cdfcb75883dc2fa"
+      "seq": 33753,
+      "hash": "11d28441e333db12b063155f8f97c8229453f180e0240ae2d8faab05842cadc7"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "6ec7c2e1958bd6e12f50d98ec97b21d597ed4f550c9f3559f7882edaa3af7faf|11d28441e333db12b063155f8f97c8229453f180e0240ae2d8faab05842cadc7|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "3cc562b991ebb85818052038b71996eba1a6ffda",
-    "deployment": "dpl_AZ4TSMe8WJru2HbzmjQMfgoqcNKk"
+    "commit": "af22df694413bab1805566689e6cca71272ddfdb",
+    "deployment": "dpl_Ab76Ho6o37ZnRLF6Fwb1ZmnH7W1B"
   }
 }
