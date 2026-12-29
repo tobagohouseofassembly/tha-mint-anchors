@@ -1,29 +1,45 @@
 {
-  "headSeq": 30959,
-  "headHash": "82767d4ccb35786e7183c6f8a644bbba6857a539088710678b5ed61aab159a68",
-  "entries": 0,
+  "headSeq": 30984,
+  "headHash": "db81a4bdc6526c6ed5700bbf067a3683c37bbd42865d25956b58ffca79ad4090",
+  "entries": 30977,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-29T16:20:21.238Z",
-  "anchoredAt": "2026-12-29T17:10:21.319Z",
+  "chainCheckedAt": "2026-12-29T17:20:21.326Z",
+  "anchoredAt": "2026-12-29T17:20:21.326Z",
   "signatureHead": {
-    "headSeq": 34798,
-    "headHash": "6d4f3f71dc045eacbaa998bd88aa5e3b3c6b1aa6d22ce1d36946b0af9217a654",
-    "entries": 0,
+    "headSeq": 34826,
+    "headHash": "d4983bf4bb2415fb28102fa62e146dae9b004664bd69862ea2700096af3c239a",
+    "entries": 33276,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 30979,
-      "hash": "459e52e4860ee0ee5aaead1de4566398db706cc776fd25019d6294cc8b92041b"
+      "seq": 30984,
+      "hash": "db81a4bdc6526c6ed5700bbf067a3683c37bbd42865d25956b58ffca79ad4090"
     },
     "signatures": {
-      "seq": 34819,
-      "hash": "0885a99c5be62059c0b782e1cba00e3803fc216436fcd612a8a5a3deaa09ee41"
+      "seq": 34826,
+      "hash": "d4983bf4bb2415fb28102fa62e146dae9b004664bd69862ea2700096af3c239a"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "db81a4bdc6526c6ed5700bbf067a3683c37bbd42865d25956b58ffca79ad4090|d4983bf4bb2415fb28102fa62e146dae9b004664bd69862ea2700096af3c239a|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "a680094fea460e929c80a4d739092a1abe748655",
-    "deployment": "dpl_3nGTVe5FdLPCu4wczAY9ZbGZ2DwJ"
+    "commit": "e86c34dcc0d89ffaf571121cb3b84ac142985f55",
+    "deployment": "dpl_F55URAysUKn8X99vyMvzb1j7j4Ai"
   }
 }
