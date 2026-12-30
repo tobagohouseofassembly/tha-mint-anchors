@@ -4,7 +4,7 @@
   "entries": 0,
   "chainOk": true,
   "chainCheckedAt": "2026-12-29T23:20:21.678Z",
-  "anchoredAt": "2026-12-29T23:50:21.285Z",
+  "anchoredAt": "2026-12-30T00:00:21.524Z",
   "signatureHead": {
     "headSeq": 34994,
     "headHash": "a9b1a8bc8a3bb44312a410639a1a5d9facc70a10ca7d2b1e46521f378b1e1f66",
@@ -13,17 +13,17 @@
   },
   "tip": {
     "documents": {
-      "seq": 31182,
-      "hash": "98c7bfda0bdb50557ecb8dd5d337e73978d94a5ebca9c8caceb43d567f34258d"
+      "seq": 31191,
+      "hash": "6ca986d1fc19a352158b4bafa1e9db90dda56ae38598e930af561fee4fc41280"
     },
     "signatures": {
-      "seq": 35009,
-      "hash": "b6c53e6d0c83f9f520ee505237883c525c0b7259381cb61df423a65f8c3f89cd"
+      "seq": 35013,
+      "hash": "85d0d18c5275dac8fb2ef80b10897fabb9a5281eb9d25967aa24dc98ad94cde7"
     }
   },
   "kind": "light",
   "code": {
-    "commit": "a90c064ae7a54948ce99c14af9603659bc033805",
-    "deployment": "dpl_3rbNYbkTHzZtmtV1EZEvE2BS7qH5"
+    "commit": "93158e62812aa1bf7d442f3015aa5ecb148269d2",
+    "deployment": "dpl_GPYoEdxovyBdyiKEcwxojAyHR31v"
   }
 }
