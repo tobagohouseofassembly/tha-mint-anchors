@@ -1,29 +1,45 @@
 {
-  "headSeq": 31536,
-  "headHash": "ddeb4c1c3bcb10998c1b735f2c28e14bf88c132d74da6583e1181c61b614591e",
-  "entries": 0,
+  "headSeq": 31581,
+  "headHash": "25a35d22ef4e1ede6fdddde60bfa173a90887d9bb6c8770f26ad67ab0547dfe5",
+  "entries": 31572,
   "chainOk": true,
-  "chainCheckedAt": "2026-12-30T13:20:21.440Z",
-  "anchoredAt": "2026-12-30T14:10:21.318Z",
+  "chainCheckedAt": "2026-12-30T14:20:21.756Z",
+  "anchoredAt": "2026-12-30T14:20:21.756Z",
   "signatureHead": {
-    "headSeq": 35351,
-    "headHash": "187b892dcb6b2067f18a4b634d1de6a0d79369a237684cc9c4aefd9564ee5b9d",
-    "entries": 0,
+    "headSeq": 35387,
+    "headHash": "791ebbe7acb55aefdf0a53614954918659b47ceba6e3c8daa70ad7d10e2c168c",
+    "entries": 33829,
     "chainOk": true
   },
   "tip": {
     "documents": {
-      "seq": 31573,
-      "hash": "8b180fbfad98d356d3f80da47ab4f095f7def8ea035ab45ae45a782a9e3494be"
+      "seq": 31581,
+      "hash": "25a35d22ef4e1ede6fdddde60bfa173a90887d9bb6c8770f26ad67ab0547dfe5"
     },
     "signatures": {
-      "seq": 35383,
-      "hash": "5429667d5ab01a59e6306dfbef1c5dc3d9355d530e9626c31567ee130e125d57"
+      "seq": 35387,
+      "hash": "791ebbe7acb55aefdf0a53614954918659b47ceba6e3c8daa70ad7d10e2c168c"
     }
   },
-  "kind": "light",
+  "keyManifest": {
+    "hash": "09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+    "rootVerified": true,
+    "posture": "root-signed"
+  },
+  "imprint": "25a35d22ef4e1ede6fdddde60bfa173a90887d9bb6c8770f26ad67ab0547dfe5|791ebbe7acb55aefdf0a53614954918659b47ceba6e3c8daa70ad7d10e2c168c|09371c3402c5c79756b451ee8d20bf283f949d08fb4ff855c8bf42fadfbba4f6",
+  "kind": "full",
+  "breaks": {
+    "documents": {
+      "total": 0,
+      "hash": null
+    },
+    "signatures": {
+      "total": 0,
+      "hash": null
+    }
+  },
   "code": {
-    "commit": "1c7dca6e6d2339efeaf5f0c94ed5f48555096eff",
-    "deployment": "dpl_D2ezpdVXKQt7K1FDJEUoZk5TfC2g"
+    "commit": "08c41d57fbd4feed01734a12a45240c8aa4788c5",
+    "deployment": "dpl_4rxT3TQtUo2Nf2o8zY6iWmY8zH4Y"
   }
 }
